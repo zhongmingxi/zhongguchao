@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中古潮 - 非遗手作品牌官网</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family: "PingFang SC","Microsoft YaHei",sans-serif}
+body{background:#E6C68C;color:#3A2414}
+
+/* 导航 */
+.nav{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:10px 30px;
+    border-bottom:1px solid #d4b076;
+	gap:30px;
+	
+}
+.logo{font-weight:bold;font-size:25px;letter-spacing:5px}
+.menu{display:flex;gap:45px;font-size:18px}
+.menu span{cursor:pointer}
+.menu span:hover{color:#8B5A2B}
+
+/* Banner */
+.banner{
+    background:linear-gradient(rgba(58,36,20,0.85),rgba(58,36,20,0.85)),
+    url('./img/pic7.jpg') center/cover no-repeat;
+    color:#E6C68C;text-align:center;padding:290px 200px;
+}
+.banner h1{
+    font-size:42px;
+    letter-spacing:6px;
+    font-weight:500;
+}
+.banner p{
+    margin-top:12px;
+    font-size:15px;
+    opacity:0.9;
+}
+
+/* 分类导航 */
+.tabbar{
+    display:flex;justify-content:center;
+    gap:150px;padding:30px 0;
+    background:#E6C68C;
+    font-size:25px;
+}
+.tabbar span{cursor:pointer}
+.tabbar span:hover{color:#8B5A2B}
+
+/* 品牌介绍 */
+.intro{
+    padding:40px 30px;
+    display:grid;
+    grid-template-columns:58% 38%;
+    gap:30px;
+}
+.title{
+    font-size:30px;
+    margin-bottom:16px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.title::before{
+    content:"";width:4px;height:20px;background:#3A2414;
+}
+.text{
+    font-size:18px;
+    line-height:1.8;
+    color:#44301f;
+}
+.pic img{
+    width:100%;
+    border-radius:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 产品展示 */
+.product{
+    padding:0 40px 100px;
+}
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:50px;
+    margin-top:25px;
+}
+.product-item{
+    border-radius:8px;
+    overflow:hidden;
+    background:#fff;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+.product-item img{
+    width:100%;
+    height:210px;
+    object-fit:cover;
+}
+.product-info{
+    padding:25px;
+}
+.product-info h3{
+    font-size:18PX;
+    color:#3A2414;
+    margin-bottom:6px;
+}
+.product-info p{
+    font-size:12px;
+    color:#777;
+}
+
+/* 品牌理念 */
+.idea{
+    background:#f6e6c8;
+    padding:40px 30px;
+    text-align:center;
+}
+.idea h2{
+    font-size:30px;
+    margin-bottom:16px;
+}
+.idea p{
+    max-width:700px;
+    margin:0 auto;
+    font-size:14px;
+    line-height:1.8;
+    color:#555;
+}
+
+/* 底部 */
+.footer{
+    background:#3A2414;
+    color:#E6C68C;
+    text-align:center;
+    padding:24px;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 导航 -->
+<div class="nav">
+	<div class="logo"> · 一针一线皆传承 · </div>
+    <div class="logo"> · 中古潮 · </div>
+    <div class="logo"> · 一绣一物总关情 · </div>
+    </div>
+</div>
+
+<!-- Banner -->
+<div class="banner">
+</div>
+
+<!-- 分类栏 -->
+<div class="tabbar">
+    <span><首页></首页></span>
+    <span><品牌介绍></品牌介绍></span>
+    <span><虎头鞋系列></虎头鞋系列></span>
+    <span><绣球系列></绣球系列></span>
+    <span><定制服务></定制服务></span>
+</div>
+
+<!-- 品牌介绍 -->
+<div class="intro">
+    <div>
+        <div class="title">品牌介绍</div>
+        <div class="text">
+            中古潮是专注非遗手工传承的文创品牌，以传统虎头鞋、壮族绣球为核心产品，联合各地资深非遗匠人，坚持手工制作、古法技艺与现代审美结合。
+            <br><br>
+            我们以“让非遗走进现代生活”为理念，通过线上线下一体化运营，将传统手作转化为日常可用、礼品相宜、收藏有价的文创好物，让古老技艺在当代重新焕发活力，实现可持续传承。
+            <br><br>
+            目前已在多地建立非遗手作工坊，坚持正品保障、匠人直供、文化溯源，让每一件作品都有温度、有故事、有底蕴。
+        </div>
+    </div>
+    <div class="pic">
+		<img src="img/pic3.jpg" alt="红色虎头鞋" style="width: 300px;height: 180px;">
+		<img src="img/pic4.jpg" alt="绿色虎头鞋" style="width: 300px;height: 180px;">
+    </div>
+</div>
+
+<!-- 产品展示 -->
+<div class="product">
+    <div class="title">产品展示</div>
+    <div class="product-grid">
+        <div class="product-item">
+           <img src="img/pic2.jpg" alt="黄色虎头鞋" style="width: 480px;height: 200px;">
+            <div class="product-info">
+                <h3>手工婴儿虎头鞋</h3>
+                <p>传统刺绣 · 软底舒适 · 匠人手工</p >
+            </div>
+        </div>
+        <div class="product-item">
+		<img src="img/pic5.jpg" alt="绣球1" style="width: 480px;height: 200px;">
+            <div class="product-info">
+                <h3>手工壮族绣球</h3>
+                <p>非遗技艺 · 吉祥寓意 · 挂件装饰</p >
+            </div>
+        </div>
+        <div class="product-item">
+		<img src="img/pic6.jpg" alt="非遗文化礼盒" style="width: 480px;height: 200px;">
+            <div class="product-info">
+                <h3>非遗文化礼盒</h3>
+                <p>节日礼品 · 企业定制 · 文化纪念</p >
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 品牌理念 -->
+<div class="idea">
+    <h2>品牌理念</h2>
+    <p>
+        以匠心守初心，以文化铸品牌。
+        中古潮坚持保护非遗本源，推动传统手工艺创新发展，让虎头鞋、绣球等经典非遗走向更多家庭，
+        让文化传承成为一种可触摸、可使用、可传递的生活方式。
+    </p >
+</div>
+
+<!-- 底部 -->
+<div class="footer">
+    中古潮 · 非遗手作品牌 © 2026 保留所有权利
+</div>
+
+</body>
+</html>
